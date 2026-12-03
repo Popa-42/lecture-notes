@@ -32,3 +32,8 @@
 #let int = math.op("int")
 #let Stab = math.op("Stab")
 #let sgn = math.op("sgn")
+
+#let Cal(body) = math.class(
+  "normal",
+  text(font: "New Computer Modern Math", math.cal(body)),
+)
